@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "C73LKX4ZNP.br.bauer.orquestrator.escala"
+        ],
+        "components": [
+          {
+            "/": "/e/*",
+            "comment": "A escala que a equipe recebe"
+          },
+          {
+            "/": "/e",
+            "comment": "O mesmo, sem a barra"
+          }
+        ]
+      }
+    ]
+  }
+}
