@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-tqgOWobckMWB4Ih4gk44daBdXqfURvWWRlTpGWieduE='; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="apple-itunes-app" content="app-id=6850948882">
+<meta name="description" content="Toque para abrir a escala de plantões no Escala.">
+<meta property="og:title" content="Escala de plantões">
+<meta property="og:description" content="Toque para abrir no Escala e ver os seus plantões.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Escala">
+<meta property="og:image" content="https://escala.orquestrator.ai/e/escala.png">
+<title>Escala de plantões</title>
+<style>:root{color-scheme:light dark;--fundo:#f6f6f3;--papel:#fff;--tinta:#0e0f1a;--calma:#565a70;--cor:#4a2ee6;--linha:#e2e1da;
+--manha:#ffeccb;--tarde:#e6e0ff;--noite:#1d1f45;--fio:#1d1f45;--marca:#5b3cff;--sombra:0 1.2rem 3rem -1.4rem rgba(29,31,69,.35)}
+@media (prefers-color-scheme:dark){:root{--fundo:#090a11;--papel:#12131e;--tinta:#f3f3f9;--calma:#a4a7bd;--cor:#ab9eff;--linha:#232433;
+--manha:#41300f;--tarde:#2b2570;--noite:#06070d;--fio:#3d4070;--marca:#6c52ff;--sombra:none}}
+*{box-sizing:border-box}[hidden]{display:none!important}html{font:100%/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--fundo);color:var(--tinta)}
+a{color:var(--cor);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid var(--cor);outline-offset:4px;border-radius:4px}
+header{overflow:hidden}
+.topo{max-width:46rem;margin:auto;padding:1.35rem 1.4rem .9rem;display:flex}
+.marca{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;font-weight:700;font-size:1.15rem;letter-spacing:-.01em;color:inherit;text-decoration:none}
+.marca svg{width:1.9rem;height:1.9rem;border-radius:.45rem}.marca .chao{fill:var(--marca)}
+.semana{display:block;width:100%;height:clamp(80px,9vw,112px)}.trilho{fill:var(--linha);opacity:.42}
+.M{fill:var(--manha)}.T{fill:var(--tarde)}.D{fill:url(#d)}.N{fill:var(--noite);stroke:var(--fio)}.d1{stop-color:var(--manha)}.d2{stop-color:var(--tarde)}
+main{flex:1;width:100%;max-width:46rem;margin:0 auto;padding:1.8rem 1.4rem 3rem}
+.cartao{background:var(--papel);border:1px solid var(--linha);border-radius:1.6rem;padding:1.7rem 1.5rem 1.6rem;box-shadow:var(--sombra)}
+.de{margin:0;color:var(--cor);font-weight:650;font-size:.98rem}
+h1{font-size:clamp(2.1rem,9vw,3.3rem);line-height:1.08;letter-spacing:-.03em;margin:.35rem 0 .5rem;text-wrap:balance;overflow-wrap:anywhere}
+h1 em{display:inline-block;font-family:"Iowan Old Style",Charter,Georgia,serif;font-weight:500;color:var(--cor);letter-spacing:-.01em}
+.lugar{margin:0;font-size:1.1rem;color:var(--calma);overflow-wrap:anywhere}.lugar:empty{display:none}
+.acoes{display:grid;gap:.7rem;margin:1.5rem 0 0}
+.botao{display:flex;align-items:center;justify-content:center;min-height:54px;padding:.7rem 1.4rem;border-radius:1rem;font-weight:650;font-size:1.08rem;text-align:center;text-decoration:none;color:#fff;background:var(--marca)}
+.botao:active{opacity:.85}.claro{color:var(--tinta);background:none;box-shadow:inset 0 0 0 1.5px var(--linha)}
+.recado{margin:1.1rem 0 0;color:var(--calma)}.nao{margin:1.1rem 0 0;padding:.9rem 1.1rem;border-radius:1rem;background:var(--manha);color:var(--tinta);font-weight:550}
+.fatos{list-style:none;margin:1.8rem .2rem 0;padding:0;display:grid;gap:.5rem 2rem;color:var(--calma);font-size:.96rem}
+.fatos li{position:relative;padding-left:1.35rem}.fatos li:before{content:"";position:absolute;left:0;top:.42em;width:.62rem;height:.8rem;border-radius:.3rem;background:var(--tarde);box-shadow:inset 0 0 0 1px var(--linha)}
+.fatos li:nth-child(2):before{background:var(--manha)}.fatos li:nth-child(3):before{background:var(--noite);box-shadow:inset 0 0 0 1px var(--fio)}
+footer{border-top:1px solid var(--linha);color:var(--calma);font-size:.88rem}footer div{max-width:46rem;margin:auto;padding:1.4rem 1.4rem 2.4rem}
+footer nav{margin-bottom:.4rem}footer nav a{display:inline-flex;align-items:center;min-height:44px;margin-right:1.3rem;font-weight:600}
+/* Um botão por aparelho: quem está no iPhone abre; no computador, só a loja; no Android e no link cortado, nenhum. */
+#abrir{display:none}[data-estado=iphone] #abrir{display:flex}[data-estado=android] .acoes,[data-estado=estragado] .acoes{display:none}
+html:not([data-estado=iphone]) .claro{color:#fff;background:var(--marca);box-shadow:none}
+[data-estado=android] .recado,[data-estado=estragado] .recado,[data-estado=computador] .recado{color:var(--tinta);font-size:1.1rem}
+[data-estado=estragado] .fatos,[data-estado=android] .fatos{display:none}
+[data-estado=computador] .cartao{display:flex;flex-direction:column}[data-estado=computador] .acoes{order:1}
+@media (min-width:40rem){.cartao{padding:2.4rem 2.4rem 2.2rem}.acoes{grid-auto-flow:column;justify-content:start;grid-auto-columns:minmax(13.5rem,auto)}.fatos{grid-template-columns:repeat(3,1fr)}}</style>
+</head>
+<body>
+<header>
+<div class="topo"><a class="marca" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="chao" width="32" height="32"/><rect x="7" y="9" width="12" height="4" rx="2" fill="#fff"/><rect x="11" y="14" width="14" height="4" rx="2" fill="#fff" opacity=".88"/><rect x="7" y="19" width="9" height="4" rx="2" fill="#c9f24d"/></svg>Escala</a></div>
+<svg class="semana" viewBox="0 0 1200 106" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="d"><stop class="d1"/><stop class="d2" offset="1"/></linearGradient></defs><rect class="trilho" x="-20" y="4" width="1240" height="26"/><rect class="D" x="-54" y="4" width="51" height="26" rx="13"/><rect class="N" x="226" y="4" width="51" height="26" rx="13"/><rect class="D" x="394" y="4" width="51" height="26" rx="13"/><rect class="N" x="674" y="4" width="51" height="26" rx="13"/><rect class="D" x="842" y="4" width="51" height="26" rx="13"/><rect class="N" x="1122" y="4" width="51" height="26" rx="13"/><rect class="trilho" x="-20" y="40" width="1240" height="26"/><rect class="N" x="114" y="40" width="51" height="26" rx="13"/><rect class="M" x="282" y="40" width="23" height="26" rx="13"/><rect class="T" x="422" y="40" width="23" height="26" rx="13"/><rect class="N" x="674" y="40" width="51" height="26" rx="13"/><rect class="D" x="842" y="40" width="51" height="26" rx="13"/><rect class="N" x="1122" y="40" width="51" height="26" rx="13"/><rect class="trilho" x="-20" y="76" width="1240" height="26"/><rect class="N" x="2" y="76" width="51" height="26" rx="13"/><rect class="D" x="170" y="76" width="51" height="26" rx="13"/><rect class="N" x="562" y="76" width="51" height="26" rx="13"/><rect class="M" x="730" y="76" width="23" height="26" rx="13"/><rect class="T" x="870" y="76" width="23" height="26" rx="13"/><rect class="N" x="1122" y="76" width="51" height="26" rx="13"/></svg>
+</header>
+<main>
+<section class="cartao" aria-live="polite">
+<p class="de" id="de">Uma escala para você</p>
+<h1 id="titulo">Sua escala chegou</h1>
+<p class="lugar" id="lugar"></p>
+<div class="acoes"><a class="botao" id="abrir" href="escala://e/">Abrir no Escala</a><a class="botao claro" href="https://apps.apple.com/app/id6850948882">Baixar na App Store</a></div>
+<p class="recado" id="recado">Baixe o Escala no iPhone e, depois, toque no link de novo.</p>
+<p class="nao" id="nao" hidden>Não abriu? Baixe o Escala na App Store e, depois, toque no link de novo.</p>
+</section>
+<ul class="fatos"><li>Você toca no seu nome e vê os seus plantões.</li><li>Quando a escala mudar, um toque no link novo atualiza a sua.</li><li>A escala vai dentro do link, e não chega até nós.</li></ul>
+</main>
+<footer><div><nav aria-label="Páginas"><a href="../suporte/">Ajuda</a><a href="../termos/">Termos de Uso</a><a href="../privacidade/">Privacidade</a></nav>© 2026 C&amp;C Health and Research Inova Simples (I.S.) · CNPJ 69.698.763/0001-54 · Iporá – GO<br><a href="https://orquestrator.ai/">Orquestrator</a></div></footer>
+<script>(function(){
+"use strict";
+var d=document,A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
+var MESES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+function $(i){return d.getElementById(i)}
+function varint(b,p){var v=0,m=1;for(;p.i<b.length&&m<5e14;m*=128){var x=b[p.i++];v+=(x&127)*m;if(x<128)return v}return null}
+function crc(b,n){var c=-1,i,k;for(i=0;i<n;i++){c^=b[i];for(k=0;k<8;k++)c=c&1?c>>>1^0xedb88320:c>>>1}return~c>>>0}
+// O link inteiro mora depois do «#», que o navegador não manda a ninguém. Aqui só se lê o cabeçalho dele, e só neste aparelho.
+function ler(t){
+  var b=[],v=0,n=0,total=null,i,x;
+  for(i=0;i<t.length&&b.length<4e5;i++){
+    x=A.indexOf(t.charAt(i));if(x<0){if(/\s/.test(t.charAt(i)))continue;break}
+    v=(v<<6|x)&16383;n+=6;if(n<8)continue;
+    n-=8;b.push(v>>n&255);
+    if(total===null&&b.length>1)total=varint(b,{i:1});
+    if(total!==null&&b.length>=total){if(v&(1<<n)-1)return null;break}
+  }
+  if(total===null||b.length!==total||total<28)return null;
+  var s=((b[total-4]<<24|b[total-3]<<16|b[total-2]<<8|b[total-1])>>>0);
+  if(crc(b,total-4)!==s)return null;
+  if(b[0]!==1)return{};
+  var p={i:1};varint(b,p);p.i+=16;varint(b,p);varint(b,p);
+  var dia=varint(b,p),dias=varint(b,p);
+  function texto(){var q=varint(b,p),r=b.slice(p.i,p.i+q);p.i+=q;return new TextDecoder("utf-8").decode(new Uint8Array(r))}
+  var lugar=texto(),quem=texto();
+  if(dia===null||!dias||dias>100)return null;
+  return{de:new Date(Date.UTC(2000,0,1+dia)),ate:new Date(Date.UTC(2000,0,dia+dias)),lugar:lugar,quem:quem}
+}
+function quando(e){
+  if(!e.de)return"";
+  var a=e.de,z=e.ate,m=function(x){return MESES[x.getUTCMonth()]};
+  if(a.getUTCMonth()===z.getUTCMonth()&&a.getUTCFullYear()===z.getUTCFullYear())return"de "+m(a)+(a.getUTCFullYear()===new Date().getFullYear()?"":" de "+a.getUTCFullYear());
+  return"de "+a.getUTCDate()+" de "+m(a)+" a "+z.getUTCDate()+" de "+m(z)
+}
+function mostrar(){
+  var t=location.hash.slice(1),e=ler(t),ua=navigator.userAgent,estado;
+  var iphone=/iPhone|iPod|iPad/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  estado=!e?"estragado":/Android/.test(ua)?"android":iphone?"iphone":"computador";
+  d.documentElement.setAttribute("data-estado",estado);
+  $("nao").hidden=true;
+  if(!e){
+    $("de").textContent="Não deu para ler";$("titulo").textContent="Este link chegou cortado";$("lugar").textContent="";
+    $("recado").textContent="Peça para mandar de novo, ou como arquivo.";
+    d.title="Link cortado · Escala";return
+  }
+  $("de").textContent=e.quem?"Mandada por "+e.quem:"Uma escala para você";
+  $("titulo").textContent="Escala ";
+  if(e.de){var g=d.createElement("em");g.textContent=quando(e);$("titulo").appendChild(g)}else $("titulo").textContent="Sua escala chegou";
+  $("lugar").textContent=e.lugar||"";
+  d.title=("Escala "+quando(e)).trim()+(e.lugar?" · "+e.lugar:"");
+  $("recado").textContent=estado==="android"?"O Escala é para iPhone. Peça o PDF a quem mandou.":
+    estado==="computador"?"O Escala é para iPhone. Abra este link no seu iPhone.":"Ainda não tem o Escala? Baixe e, depois, toque no link de novo. É grátis para baixar e tem assinatura mensal.";
+  $("abrir").href="escala://e/#"+t;
+  var faixa=d.querySelector('meta[name="apple-itunes-app"]');
+  if(faixa)faixa.content="app-id=6850948882, app-argument=https://escala.orquestrator.ai/e/#"+t
+}
+$("abrir").addEventListener("click",function(){setTimeout(function(){if(!d.hidden)$("nao").hidden=false},1800)});
+window.addEventListener("hashchange",mostrar);
+mostrar()
+})();</script>
+</body>
+</html>

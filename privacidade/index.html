@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="O que fica no seu iPhone e o que nunca chega até nós.">
+<title>Privacidade · Escala</title>
+<link rel="canonical" href="https://escala.orquestrator.ai/privacidade/">
+<style>:root{color-scheme:light dark;--fundo:#f6f6f3;--papel:#fff;--tinta:#0e0f1a;--calma:#565a70;--cor:#4a2ee6;--linha:#e2e1da;
+--manha:#ffeccb;--tarde:#e6e0ff;--noite:#1d1f45;--fio:#1d1f45;--marca:#5b3cff}
+@media (prefers-color-scheme:dark){:root{--fundo:#090a11;--papel:#12131e;--tinta:#f3f3f9;--calma:#a4a7bd;--cor:#ab9eff;--linha:#232433;
+--manha:#41300f;--tarde:#2b2570;--noite:#06070d;--fio:#3d4070;--marca:#6c52ff}}
+*{box-sizing:border-box}html{font:100%/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--fundo);color:var(--tinta)}
+a{color:var(--cor);text-underline-offset:.18em;overflow-wrap:anywhere}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--cor);outline-offset:4px;border-radius:4px}
+.pular{position:absolute;left:1rem;top:-5rem;z-index:2;background:var(--papel);padding:.6rem 1rem;border-radius:.6rem}.pular:focus{top:1rem}
+header{overflow:hidden}
+.topo{max-width:46rem;margin:auto;padding:1.35rem 1.4rem .9rem;display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;align-items:center}
+.marca{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;margin-right:auto;font-weight:700;font-size:1.15rem;letter-spacing:-.01em;color:inherit;text-decoration:none}
+.marca svg{width:1.9rem;height:1.9rem;border-radius:.45rem}.marca .chao{fill:var(--marca)}
+nav a{display:inline-flex;align-items:center;min-height:44px;margin-right:1.2rem;color:inherit;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:last-child{margin-right:0}nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--cor)}
+.semana{display:block;width:100%;height:clamp(80px,9vw,112px)}.trilho{fill:var(--linha);opacity:.42}
+.M{fill:var(--manha)}.T{fill:var(--tarde)}.D{fill:url(#d)}.N{fill:var(--noite);stroke:var(--fio)}.d1{stop-color:var(--manha)}.d2{stop-color:var(--tarde)}
+main{max-width:46rem;margin:auto;padding:1.8rem 1.4rem 3.5rem}
+h1,h2{line-height:1.2;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,7vw,2.9rem);margin:0 0 .5rem}h1 em{font-family:"Iowan Old Style",Charter,Georgia,serif;font-weight:500;color:var(--cor);letter-spacing:0}
+h2{font-size:1.35rem;margin:2.4rem 0 .6rem;scroll-margin-top:1rem}
+p{margin:.8rem 0}.data{color:var(--calma);font-size:.95rem;margin:0 0 1.2rem}.abre{font-size:1.1rem}
+.resumo{background:var(--papel);border:1px solid var(--linha);border-radius:1.4rem;padding:1.2rem 1.4rem;margin:1.6rem 0}
+.resumo h2{font-size:1.05rem;margin:0 0 .5rem}.resumo ul{list-style:none;margin:0;padding:0}
+.resumo li{position:relative;padding:.35rem 0 .35rem 2rem}
+.resumo li:before{content:"";position:absolute;left:0;top:.62rem;width:1.15rem;height:1.15rem;border-radius:50%;background:var(--cor)}
+.resumo li:after{content:"";position:absolute;left:.4rem;top:.83rem;width:.3rem;height:.52rem;border:solid var(--papel);border-width:0 .14rem .14rem 0;transform:rotate(42deg)}
+main ul{padding-left:1.2rem}main li{margin:.35rem 0}main li::marker{color:var(--cor)}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.7rem}summary::-webkit-details-marker{display:none}
+summary:before{content:"";flex:none;width:.5rem;height:.5rem;border:solid var(--cor);border-width:0 .15rem .15rem 0;transform:rotate(-45deg);transition:transform .15s}
+details[open]>summary:before{transform:rotate(45deg)}
+.indice{margin:1.4rem 0 0}.indice summary{font-weight:600;color:var(--cor)}.indice ul{columns:2;column-gap:2rem;margin:.2rem 0 0}@media(max-width:34rem){.indice ul{columns:1}}
+.pergunta{border-top:1px solid var(--linha)}.pergunta summary{padding:.75rem 0}.pergunta h2{font-size:1.1rem;margin:0;letter-spacing:-.01em}.pergunta div{padding:0 0 1rem 1.2rem}.pergunta div>:first-child{margin-top:0}
+.pergunta+section{border-top:1px solid var(--linha)}
+#contato+p{margin-top:0}.contato p{margin:.2rem 0}.contato p:last-child a{display:inline-flex;min-height:44px;align-items:center}
+footer{border-top:1px solid var(--linha);color:var(--calma);font-size:.88rem}footer div{max-width:46rem;margin:auto;padding:1.4rem 1.4rem 2.4rem}
+@media print{header,.indice,.pular{display:none}body{background:#fff;color:#000}main{max-width:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary:before{transition:none}}</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header>
+<div class="topo"><a class="marca" href="../"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="chao" width="32" height="32"/><rect x="7" y="9" width="12" height="4" rx="2" fill="#fff"/><rect x="11" y="14" width="14" height="4" rx="2" fill="#fff" opacity=".88"/><rect x="7" y="19" width="9" height="4" rx="2" fill="#c9f24d"/></svg>Escala</a><nav aria-label="Páginas"><a href="../suporte/">Ajuda</a><a href="../termos/">Termos de Uso</a><a href="../privacidade/" aria-current=page>Privacidade</a></nav></div>
+<svg class="semana" viewBox="0 0 1200 106" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="d"><stop class="d1"/><stop class="d2" offset="1"/></linearGradient></defs><rect class="trilho" x="-20" y="4" width="1240" height="26"/><rect class="D" x="-54" y="4" width="51" height="26" rx="13"/><rect class="N" x="226" y="4" width="51" height="26" rx="13"/><rect class="D" x="394" y="4" width="51" height="26" rx="13"/><rect class="N" x="674" y="4" width="51" height="26" rx="13"/><rect class="D" x="842" y="4" width="51" height="26" rx="13"/><rect class="N" x="1122" y="4" width="51" height="26" rx="13"/><rect class="trilho" x="-20" y="40" width="1240" height="26"/><rect class="N" x="114" y="40" width="51" height="26" rx="13"/><rect class="M" x="282" y="40" width="23" height="26" rx="13"/><rect class="T" x="422" y="40" width="23" height="26" rx="13"/><rect class="N" x="674" y="40" width="51" height="26" rx="13"/><rect class="D" x="842" y="40" width="51" height="26" rx="13"/><rect class="N" x="1122" y="40" width="51" height="26" rx="13"/><rect class="trilho" x="-20" y="76" width="1240" height="26"/><rect class="N" x="2" y="76" width="51" height="26" rx="13"/><rect class="D" x="170" y="76" width="51" height="26" rx="13"/><rect class="N" x="562" y="76" width="51" height="26" rx="13"/><rect class="M" x="730" y="76" width="23" height="26" rx="13"/><rect class="T" x="870" y="76" width="23" height="26" rx="13"/><rect class="N" x="1122" y="76" width="51" height="26" rx="13"/></svg>
+</header>
+<main id="conteudo">
+<h1>Política de <em>Privacidade</em></h1>
+<p class="data">Vigente a partir de 23 de dezembro de 2026.</p>
+<p class="abre">Esta política conta o que acontece com as suas informações, e com as da sua equipe, no app Escala para iPhone. Ela segue a Lei Geral de Proteção de Dados Pessoais (LGPD, Lei nº 13.709/2018).</p>
+<section class="resumo" aria-labelledby="em-resumo"><h2 id="em-resumo">Em resumo</h2><ul><li><strong>O que você põe no app fica no seu iPhone.</strong> Não há conta, anúncio nem rastreio, e nada passa por servidor nosso.</li><li><strong>A escala só vai para alguém quando você manda.</strong> Ela vai dentro do próprio link ou arquivo, e quem recebe vê.</li><li><strong>A assinatura é com a Apple.</strong> Não recebemos o seu nome nem o seu cartão.</li><li><strong>Não escreva dados de pacientes nem o motivo médico de um afastamento.</strong></li><li>Nós só recebemos o que você escrever ao suporte e, se você autorizar no iPhone, relatórios técnicos da Apple.</li></ul></section>
+<details class="indice"><summary>Nesta página</summary><ul><li><a href="#quem-responde-pelos-dados">Quem responde pelos dados</a></li><li><a href="#o-que-fica-no-seu-iphone">O que fica no seu iPhone</a></li><li><a href="#a-escala-que-voce-manda">A escala que você manda</a></li><li><a href="#o-que-mais-sai-quando-voce-pede">O que mais sai quando você pede</a></li><li><a href="#a-assinatura">A assinatura</a></li><li><a href="#lembretes">Lembretes</a></li><li><a href="#o-que-o-app-pede-e-o-que-nao-pede">O que o app pede e o que não pede</a></li><li><a href="#dados-da-sua-equipe">Dados da sua equipe</a></li><li><a href="#o-que-a-apple-informa-para-nos">O que a Apple informa para nós</a></li><li><a href="#quando-voce-escreve-para-o-suporte">Quando você escreve para o suporte</a></li><li><a href="#com-quem-compartilhamos">Com quem compartilhamos</a></li><li><a href="#como-apagar">Como apagar</a></li><li><a href="#os-direitos-de-cada-pessoa">Os direitos de cada pessoa</a></li><li><a href="#seguranca">Segurança</a></li><li><a href="#criancas-e-adolescentes">Crianças e adolescentes</a></li><li><a href="#as-nossas-paginas-na-internet">As nossas páginas na internet</a></li><li><a href="#mudancas-nesta-politica">Mudanças nesta política</a></li><li><a href="#contato">Contato</a></li></ul></details>
+<section aria-labelledby="quem-responde-pelos-dados"><h2 id="quem-responde-pelos-dados">Quem responde pelos dados</h2>
+<p>Pelos poucos dados que chegam até nós, quem responde é a C&amp;C Health and Research Inova Simples (I.S.), CNPJ 69.698.763/0001-54, responsável pela marca Orquestrator. Para qualquer assunto sobre dados pessoais, escreva para <a href="mailto:contato@orquestrator.app">contato@orquestrator.app</a>. É o nosso canal para isso, como pede a LGPD.</p>
+<p>Pelos dados da equipe, quem responde é quem os põe no app e quem os manda. A parte Dados da sua equipe explica.</p></section>
+<section aria-labelledby="o-que-fica-no-seu-iphone"><h2 id="o-que-fica-no-seu-iphone">O que fica no seu iPhone</h2>
+<ul><li><strong>Serviço:</strong> o nome, quantas pessoas trabalham em cada turno, as regras da escala e o valor por hora.</li><li><strong>Equipe:</strong> nome, função, cor, limite de horas, turnos de preferência, folgas pedidas, férias e licenças. Se você quiser, também o valor por hora e o WhatsApp de cada pessoa.</li><li><strong>Plantões:</strong> o dia, o turno, quem está escalado, como o plantão entrou e, quando o app não teve certeza, o que estava escrito na escala original.</li><li><strong>Escalas trazidas:</strong> das últimas que você trouxe ou recebeu, o nome do arquivo, a data, o lugar, quem mandou, os plantões e as ausências como chegaram, o que ficou por conferir e o que saiu da sua escala por causa delas. Servem para comparar com uma versão corrigida e para você poder desfazer. Das mais antigas fica só um registro curto.</li><li><strong>Trocas, folha e envios:</strong> os pedidos e as trocas registradas, os repasses conferidos e os meses que você já mandou.</li><li><strong>Assinatura:</strong> se ela está valendo e até quando.</li><li><strong>Escolhas:</strong> quem é você na equipe, o tema, os lembretes e o que você respondeu sobre uma sigla.</li></ul>
+<p>Tudo isso fica na área reservada do app. Nós não conseguimos ver, copiar nem recuperar os seus dados. Eles ficam no aparelho enquanto você os mantiver.</p>
+<p>Os arquivos que o app prepara para você mandar são apagados quando ele é aberto de novo. Se um dia o arquivo da escala não abrir, o app guarda o original, para você tentar recuperá-lo, até você usar Apagar tudo.</p>
+<p>Se o backup do iPhone estiver ligado, ele pode incluir os dados do app. Quem controla o backup é você, nos ajustes da Apple.</p></section>
+<section aria-labelledby="a-escala-que-voce-manda"><h2 id="a-escala-que-voce-manda">A escala que você manda</h2>
+<p><strong>Por link.</strong> A escala vai inteira dentro do link, depois do sinal #. Quem leva é o app que você escolher, como o WhatsApp. Nada passa por servidor nosso.</p>
+<p>Quem ainda não tem o app cai em uma página nossa, hospedada no GitHub. Ela mostra só o mês e o nome do serviço, e lê isso ali mesmo, no aparelho de quem abriu. <strong>O que vem depois do # não chega ao GitHub,</strong> porque o navegador não envia essa parte.</p>
+<p><strong>Por AirDrop, arquivo ou QR code.</strong> É a mesma escala. O QR code é o link em forma de imagem, e também aparece no pé do PDF.</p>
+<p><strong>O que vai:</strong> o nome do serviço, o seu primeiro nome, a data, os nomes e as funções, os plantões, as vagas e o que ainda está por conferir.</p>
+<p><strong>O que não vai:</strong> valores, telefones, limites de horas, preferências, férias, licenças, folgas pedidas, trocas e folha.</p>
+<p><strong>Quem tem o link tem a escala.</strong> Ele não tem senha nem prazo, e quem recebe pode passá-lo adiante. Mande só a quem precisa.</p></section>
+<section aria-labelledby="o-que-mais-sai-quando-voce-pede"><h2 id="o-que-mais-sai-quando-voce-pede">O que mais sai quando você pede</h2>
+<ul><li><strong>Pedido de troca.</strong> O app escolhido, como o WhatsApp, recebe a mensagem que está na tela, com o primeiro nome do colega e os plantões. Se você guardou o número dele, recebe também o número.</li><li><strong>PDF.</strong> Leva o nome do serviço, os nomes por dia e turno, as horas de cada pessoa e o QR code da escala. Não leva dinheiro nem telefone.</li><li><strong>Planilha e calendário.</strong> Levam o dia, o turno, o horário, o nome e a função de cada pessoa.</li><li><strong>Planilha de repasses.</strong> Leva o nome, a função, as horas, o valor por hora e o total de cada pessoa.</li><li><strong>Cópia de segurança.</strong> Leva tudo o que está no app, inclusive valores, licenças e números de WhatsApp. É um arquivo sem senha.</li></ul>
+<p>Depois de mandado, o arquivo segue as regras de quem o recebe e do app que o levou.</p></section>
+<section aria-labelledby="a-assinatura"><h2 id="a-assinatura">A assinatura</h2>
+<p>A compra é feita na App Store. O app pergunta à App Store, no próprio iPhone, se a assinatura está valendo, e guarda só a resposta.</p>
+<p><strong>Não recebemos o seu nome, o seu cartão nem a sua Conta Apple.</strong> Os relatórios de venda que a Apple nos mostra não dizem quem assinou.</p></section>
+<section aria-labelledby="lembretes"><h2 id="lembretes">Lembretes</h2>
+<p>Só existem se você ligar. O próprio iPhone guarda e mostra os avisos, sem internet. Eles trazem o dia, o horário, o turno e o nome do serviço, e podem aparecer com a tela bloqueada. Para esconder, abra Ajustes do iPhone, Notificações, Escala.</p></section>
+<section aria-labelledby="o-que-o-app-pede-e-o-que-nao-pede"><h2 id="o-que-o-app-pede-e-o-que-nao-pede">O que o app pede e o que não pede</h2>
+<ul><li><strong>Pede uma permissão só:</strong> a de mandar avisos, e apenas se você ligar os lembretes.</li><li><strong>Não pede</strong> acesso a contatos, calendários, fotos, câmera, microfone nem localização.</li><li><strong>Só lê o arquivo que você escolher ou mandar para ele.</strong> O original não muda.</li><li><strong>Só olha o que você copiou quando você toca para colar.</strong></li></ul></section>
+<section aria-labelledby="dados-da-sua-equipe"><h2 id="dados-da-sua-equipe">Dados da sua equipe</h2>
+<p>Quem monta, traz ou manda a escala usa dados de outras pessoas: os colegas. Pela LGPD, quem decide como esses dados são usados é o controlador. <strong>No app Escala, o controlador é você, ou a instituição em nome da qual você cuida da escala.</strong> Nós não tratamos esses dados, porque eles não chegam até nós.</p>
+<p>Por isso, cabe a você:</p>
+<ul><li>usar os dados só para organizar os plantões e os repasses;</li><li>pôr só o necessário. O valor por hora e o WhatsApp são opcionais;</li><li>contar à equipe que os dados dela estão na escala, e para quê (LGPD, art. 9º);</li><li>atender o colega que pedir para ver, corrigir ou apagar os dados dele;</li><li>mandar a escala só a quem precisa dela.</li></ul>
+<p><strong>Não registre o motivo médico de um afastamento.</strong> Escolha Licença e as datas.</p>
+<p><strong>O app não pede dados de pacientes. Não os escreva.</strong></p></section>
+<section aria-labelledby="o-que-a-apple-informa-para-nos"><h2 id="o-que-a-apple-informa-para-nos">O que a Apple informa para nós</h2>
+<p>Recebemos da Apple relatórios de downloads e de vendas, sem o nome de ninguém. Se você autorizou, nos ajustes do iPhone, o compartilhamento de análises com desenvolvedores, ela também pode nos enviar relatórios de falha e de uso. Eles trazem dados técnicos, como o modelo do aparelho e a versão do sistema, sem o conteúdo da sua escala. Usamos esses relatórios para achar e corrigir erros. Você desliga isso nos mesmos ajustes.</p></section>
+<section aria-labelledby="quando-voce-escreve-para-o-suporte"><h2 id="quando-voce-escreve-para-o-suporte">Quando você escreve para o suporte</h2>
+<p>Recebemos o seu endereço de e-mail e o que você decidir contar. Usamos esses dados para responder ao seu pedido e prestar o suporte previsto nos Termos de Uso (LGPD, art. 7º, V) e para cumprir obrigações legais (art. 7º, II).</p>
+<p>As mensagens ficam no Google Workspace, que presta esse serviço para nós e pode guardá-las nos Estados Unidos e em outros países onde o Google mantém centros de dados. A transferência serve só para receber, guardar e responder o seu e-mail, e segue as cláusulas-padrão da ANPD previstas no <a href="https://cloud.google.com/terms/data-processing-addendum">contrato do Google</a>.</p>
+<p>Guardamos as mensagens por até cinco anos depois do atendimento, para nos defender em um eventual processo (LGPD, art. 7º, VI). É o prazo do Código de Defesa do Consumidor, art. 27, para pedir reparação de danos. Depois, apagamos. Você pode pedir a exclusão antes disso.</p>
+<p><strong>Não envie o link da sua escala, a cópia de segurança, planilhas da equipe, senhas, documentos nem informações de saúde.</strong> Se precisar mostrar um arquivo, mande um exemplo com nomes inventados.</p></section>
+<section aria-labelledby="com-quem-compartilhamos"><h2 id="com-quem-compartilhamos">Com quem compartilhamos</h2>
+<p>Não vendemos nem alugamos dados pessoais. O app não inclui ferramentas de anúncio, de medição de uso nem componentes de outras empresas.</p>
+<p>As mensagens de suporte só são entregues a uma autoridade quando a lei obriga.</p></section>
+<section aria-labelledby="como-apagar"><h2 id="como-apagar">Como apagar</h2>
+<ul><li><strong>Uma pessoa:</strong> em Equipe, toque no nome e em Remover da equipe. Se ela já trabalhou, o nome continua na escala e na folha, e a pessoa passa para Quem saiu, no fim da Equipe. Ali, Apagar de vez tira o nome de tudo o que está no app.</li><li><strong>Uma escala trazida:</strong> em Ajustes, na parte Escalas que você trouxe, toque em Desfazer.</li><li><strong>Tudo:</strong> em Ajustes, toque em Apagar tudo. Por alguns segundos, dá para voltar atrás.</li><li><strong>O app inteiro:</strong> toque e segure o ícone, escolha Remover App e confirme em Apagar App. Isso não cancela a assinatura. A opção Desinstalar App, nos Ajustes do iPhone, conserva os dados.</li><li><strong>Mensagens de suporte:</strong> peça a exclusão em <a href="mailto:contato@orquestrator.app">contato@orquestrator.app</a>.</li></ul>
+<p>Os links, os arquivos e as cópias que você já mandou ou guardou continuam onde estão. O que estiver em um backup do iPhone segue as regras desse backup.</p></section>
+<section aria-labelledby="os-direitos-de-cada-pessoa"><h2 id="os-direitos-de-cada-pessoa">Os direitos de cada pessoa</h2>
+<p>A LGPD (art. 18) garante a você, sobre os dados que tratamos:</p>
+<ul><li>saber se tratamos dados seus e ter acesso a eles;</li><li>corrigir dados incompletos, errados ou desatualizados;</li><li>pedir a anonimização, o bloqueio ou a eliminação do que for desnecessário ou irregular;</li><li>pedir a portabilidade;</li><li>saber com quem os dados foram compartilhados;</li><li>não dar um consentimento, e saber o que acontece nesse caso;</li><li>retirar um consentimento e pedir a eliminação dos dados tratados com ele;</li><li>opor-se a um tratamento irregular.</li></ul>
+<p>Escreva para <a href="mailto:contato@orquestrator.app">contato@orquestrator.app</a>. Nós só temos o que está contado aqui, como as mensagens ao suporte: os dados da escala não chegam até nós. Se a resposta não resolver, você pode procurar a Agência Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd/pt-br">gov.br/anpd</a>.</p>
+<p><strong>Você está na escala de alguém?</strong> Peça para ver, corrigir ou apagar os seus dados a quem cuida da escala do seu serviço. Nós não temos esses dados.</p></section>
+<section aria-labelledby="seguranca"><h2 id="seguranca">Segurança</h2>
+<p>Os dados do app ficam em uma área que os outros apps não leem, com a proteção do iPhone ligada ao código do aparelho. Use um código forte e mantenha o sistema atualizado.</p>
+<p><strong>O app não tem senha própria.</strong> Quem usa o seu iPhone desbloqueado consegue ver a escala, os valores e os números de WhatsApp. No iOS 18 ou mais novo, você pode trancá-lo: toque e segure o ícone e escolha Exigir Face ID.</p></section>
+<section aria-labelledby="criancas-e-adolescentes"><h2 id="criancas-e-adolescentes">Crianças e adolescentes</h2>
+<p>O app é uma ferramenta de trabalho e não é voltado para crianças e adolescentes. Também não tem anúncio nem conversa com outras pessoas.</p></section>
+<section aria-labelledby="as-nossas-paginas-na-internet"><h2 id="as-nossas-paginas-na-internet">As nossas páginas na internet</h2>
+<p>Este texto está no app e também em <a href="https://escala.orquestrator.ai/privacidade/">escala.orquestrator.ai/privacidade</a>. As nossas páginas ficam no GitHub Pages, que registra o endereço IP de quem visita, por segurança. Elas não usam cookies nem medição de visitas.</p></section>
+<section aria-labelledby="mudancas-nesta-politica"><h2 id="mudancas-nesta-politica">Mudanças nesta política</h2>
+<p>Se uma nova versão passar a tratar dados de outra forma, atualizamos este texto antes e avisamos no app. A data no início mostra a versão em vigor.</p></section>
+<section aria-labelledby="contato" class=contato><h2 id="contato">Contato</h2>
+<p><strong>C&amp;C Health and Research Inova Simples (I.S.)</strong></p>
+<p>CNPJ 69.698.763/0001-54</p>
+<p>Av. Goiás, 851, Qd. 75, Lt. 772, Sala 01, Centro, Iporá – GO, CEP 76200-015, Brasil</p>
+<p><a href="mailto:contato@orquestrator.app">contato@orquestrator.app</a></p></section>
+</main>
+<footer><div>© 2026 C&amp;C Health and Research Inova Simples (I.S.) · CNPJ 69.698.763/0001-54 · Iporá – GO<br><a href="https://orquestrator.ai/">Orquestrator</a></div></footer>
+</body>
+</html>
